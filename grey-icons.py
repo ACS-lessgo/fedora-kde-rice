@@ -76,9 +76,16 @@ def main():
     start = pathlib.Path("/usr/share/icons/hicolor/scalable/apps/start-here.svg")
     if start.exists():
         grey(start, "grey-launcher")
+    # the Desktop folder icon has fixed colors, so it needs its own grey copy
+    desktop = pathlib.Path("/usr/share/icons/breeze-dark/places/64/user-desktop.svg")
+    (THEME / "places").mkdir(exist_ok=True)
+    if desktop.exists():
+        grey(desktop, "../places/user-desktop")
+    # FollowsColorScheme makes inherited folder icons take the scheme's grey accent
     (THEME / "index.theme").write_text(
-        "[Icon Theme]\nName=Grey\nInherits=breeze-dark,hicolor\nDirectories=apps\n\n"
-        "[apps]\nSize=256\nMinSize=8\nMaxSize=512\nType=Scalable\nContext=Applications\n")
+        "[Icon Theme]\nName=Grey\nFollowsColorScheme=true\nInherits=breeze-dark,hicolor\nDirectories=apps,places\n\n"
+        "[apps]\nSize=256\nMinSize=8\nMaxSize=512\nType=Scalable\nContext=Applications\n\n"
+        "[places]\nSize=256\nMinSize=8\nMaxSize=512\nType=Scalable\nContext=Places\n")
     print(f"Grey icons: {done}")
 
 
