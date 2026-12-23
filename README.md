@@ -2,6 +2,8 @@
 
 Monochrome, OLED-friendly KDE Plasma setup for Fedora 44 KDE.
 
+![Desktop](screenshots/desktop.png)
+
 ```bash
 git clone https://github.com/ACS-lessgo/fedora-kde-rice.git && cd fedora-kde-rice
 ./install.sh     # as your user, inside Plasma; asks for sudo
