@@ -9,6 +9,7 @@ REPO=$(cd "$(dirname "$0")" && pwd)
 WORK=$(mktemp -d)
 BACKUP=$HOME/rice-backup-$(date +%F-%H%M%S)
 VIDEO=$HOME/Videos/rice-wallpaper/synthwave-girl-mono.mp4
+LOCKVIDEO=$HOME/Videos/rice-wallpaper/digital-gaze-mono.mp4
 STILL=$HOME/Pictures/rice-lockscreen.png
 step() { printf '\n==> %s\n' "$*"; }
 plasma() { qdbus-qt6 org.kde.plasmashell /PlasmaShell org.kde.PlasmaShell.evaluateScript "$1"; }
@@ -61,6 +62,7 @@ kpackagetool6 -t Plasma/Applet -i "$REPO/assets/com.axzoros.yorhahud" >/dev/null
 step "Wallpaper"
 mkdir -p "${VIDEO%/*}" "${STILL%/*}"
 cp "$REPO/assets/wallpapers/${VIDEO##*/}" "$VIDEO"
+cp "$REPO/assets/wallpapers/${LOCKVIDEO##*/}" "$LOCKVIDEO"
 cp "$REPO/assets/wallpapers/${STILL##*/}" "$STILL"
 
 step "Nerd Font (terminal icons)"
@@ -180,8 +182,8 @@ systemctl --user start plasma-plasmashell
 
 step "Lock screen"
 W=(--file kscreenlockerrc --group Greeter --group Wallpaper --group luisbocanegra.smart.video.wallpaper.reborn --group General)
-kwriteconfig6 "${W[@]}" --key VideoUrls "[{\"filename\":\"file://$VIDEO\",\"enabled\":true,\"duration\":0,\"customDuration\":0,\"playbackRate\":0,\"loop\":false}]"
-kwriteconfig6 "${W[@]}" --key LastVideo "file://$VIDEO"
+kwriteconfig6 "${W[@]}" --key VideoUrls "[{\"filename\":\"file://$LOCKVIDEO\",\"enabled\":true,\"duration\":0,\"customDuration\":0,\"playbackRate\":0,\"loop\":false}]"
+kwriteconfig6 "${W[@]}" --key LastVideo "file://$LOCKVIDEO"
 kwriteconfig6 --file kscreenlockerrc --group Greeter --key WallpaperPlugin luisbocanegra.smart.video.wallpaper.reborn
 
 step "Login screen"
