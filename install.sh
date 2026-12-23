@@ -80,6 +80,10 @@ kbuildsycoca6 >/dev/null 2>&1 || true
 
 mkdir -p "$HOME/.local/share/konsole"
 cp "$REPO/assets/Monochrome.colorscheme" "$REPO/assets/Monochrome.profile" "$HOME/.local/share/konsole/"
+cp "$REPO/assets/wallpapers/konsole-bg.png" "$HOME/.local/share/konsole/rice-bg.png"
+scheme=$HOME/.local/share/konsole/Monochrome.colorscheme
+kwriteconfig6 --file "$scheme" --group General --key Wallpaper "$HOME/.local/share/konsole/rice-bg.png"
+kwriteconfig6 --file "$scheme" --group General --key FillStyle Crop
 if [[ -f $HOME/.config/konsolerc ]]; then cp "$HOME/.config/konsolerc" "$BACKUP/"; fi
 kwriteconfig6 --file konsolerc --group "Desktop Entry" --key DefaultProfile Monochrome.profile
 
