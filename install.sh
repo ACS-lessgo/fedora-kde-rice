@@ -78,6 +78,11 @@ python3 -I "$REPO/grey-icons.py"
 /usr/libexec/plasma-changeicons Grey
 kbuildsycoca6 >/dev/null 2>&1 || true
 
+mkdir -p "$HOME/.local/share/konsole"
+cp "$REPO/assets/Monochrome.colorscheme" "$REPO/assets/Monochrome.profile" "$HOME/.local/share/konsole/"
+if [[ -f $HOME/.config/konsolerc ]]; then cp "$HOME/.config/konsolerc" "$BACKUP/"; fi
+kwriteconfig6 --file konsolerc --group "Desktop Entry" --key DefaultProfile Monochrome.profile
+
 step "Panel and desktop widgets"
 # keep only pinned apps that exist on this machine
 launchers=$(while read -r l; do
