@@ -1,0 +1,4 @@
+applications:systemsettings.desktop
+applications:org.kde.konsole.desktop
+preferred://filemanager
+preferred://browser

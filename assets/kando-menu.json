@@ -1,0 +1,1067 @@
+{
+  "version": "3.0.1",
+  "menu": {
+    "root": {
+      "name": "Daily",
+      "icon": "award_star",
+      "iconTheme": "material-symbols-rounded",
+      "type": "root",
+      "activateWorkflow": {
+        "quickSelectKey": "Backspace",
+        "actions": [
+          {
+            "type": "close-menu"
+          }
+        ]
+      },
+      "children": [
+        {
+          "type": "submenu",
+          "name": "Apps",
+          "icon": "apps",
+          "iconTheme": "material-symbols-rounded",
+          "openWorkflow": {
+            "quickSelectKey": "A",
+            "actions": []
+          },
+          "activateWorkflow": {
+            "quickSelectKey": "Backspace",
+            "actions": [
+              {
+                "type": "close-submenu"
+              }
+            ]
+          },
+          "children": [
+            {
+              "type": "button",
+              "name": "Brave",
+              "icon": "brave",
+              "iconTheme": "simple-icons",
+              "selectWorkflow": {
+                "quickSelectKey": "B",
+                "actions": [
+                  {
+                    "type": "execute-command",
+                    "command": "brave-browser",
+                    "detached": true,
+                    "isolated": false
+                  },
+                  {
+                    "type": "close-menu"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "button",
+              "name": "Warp",
+              "icon": "terminal",
+              "iconTheme": "material-symbols-rounded",
+              "selectWorkflow": {
+                "quickSelectKey": "T",
+                "actions": [
+                  {
+                    "type": "execute-command",
+                    "command": "warp-terminal",
+                    "detached": true,
+                    "isolated": false
+                  },
+                  {
+                    "type": "close-menu"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "button",
+              "name": "Files",
+              "icon": "folder",
+              "iconTheme": "material-symbols-rounded",
+              "selectWorkflow": {
+                "quickSelectKey": "F",
+                "actions": [
+                  {
+                    "type": "execute-command",
+                    "command": "dolphin",
+                    "detached": true,
+                    "isolated": false
+                  },
+                  {
+                    "type": "close-menu"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "button",
+              "name": "Discord",
+              "icon": "discord",
+              "iconTheme": "simple-icons",
+              "selectWorkflow": {
+                "quickSelectKey": "D",
+                "actions": [
+                  {
+                    "type": "execute-command",
+                    "command": "discord",
+                    "detached": true,
+                    "isolated": false
+                  },
+                  {
+                    "type": "close-menu"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "button",
+              "name": "Obsidian",
+              "icon": "obsidian",
+              "iconTheme": "simple-icons",
+              "selectWorkflow": {
+                "quickSelectKey": "O",
+                "actions": [
+                  {
+                    "type": "execute-command",
+                    "command": "obsidian",
+                    "detached": true,
+                    "isolated": false
+                  },
+                  {
+                    "type": "close-menu"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "button",
+              "name": "Cider",
+              "icon": "music_note",
+              "iconTheme": "material-symbols-rounded",
+              "selectWorkflow": {
+                "quickSelectKey": "M",
+                "actions": [
+                  {
+                    "type": "execute-command",
+                    "command": "Cider",
+                    "detached": true,
+                    "isolated": false
+                  },
+                  {
+                    "type": "close-menu"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "type": "submenu",
+          "name": "Web",
+          "icon": "public",
+          "iconTheme": "material-symbols-rounded",
+          "openWorkflow": {
+            "quickSelectKey": "W",
+            "actions": []
+          },
+          "activateWorkflow": {
+            "quickSelectKey": "Backspace",
+            "actions": [
+              {
+                "type": "close-submenu"
+              }
+            ]
+          },
+          "children": [
+            {
+              "type": "button",
+              "name": "Gmail",
+              "icon": "gmail",
+              "iconTheme": "simple-icons",
+              "selectWorkflow": {
+                "quickSelectKey": "E",
+                "actions": [
+                  {
+                    "type": "open-uri",
+                    "uri": "https://mail.google.com"
+                  },
+                  {
+                    "type": "close-menu"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "button",
+              "name": "Google",
+              "icon": "google",
+              "iconTheme": "simple-icons",
+              "selectWorkflow": {
+                "quickSelectKey": "G",
+                "actions": [
+                  {
+                    "type": "open-uri",
+                    "uri": "https://www.google.com"
+                  },
+                  {
+                    "type": "close-menu"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "button",
+              "name": "GitHub",
+              "icon": "github",
+              "iconTheme": "simple-icons",
+              "selectWorkflow": {
+                "quickSelectKey": "H",
+                "actions": [
+                  {
+                    "type": "open-uri",
+                    "uri": "https://github.com/YOUR_GITHUB_USERNAME"
+                  },
+                  {
+                    "type": "close-menu"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "button",
+              "name": "YouTube",
+              "icon": "youtube",
+              "iconTheme": "simple-icons",
+              "selectWorkflow": {
+                "quickSelectKey": "Y",
+                "actions": [
+                  {
+                    "type": "open-uri",
+                    "uri": "https://www.youtube.com/@YOUR_YOUTUBE_HANDLE"
+                  },
+                  {
+                    "type": "close-menu"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "button",
+              "name": "LastFM",
+              "icon": "lastdotfm",
+              "iconTheme": "simple-icons",
+              "selectWorkflow": {
+                "quickSelectKey": "L",
+                "actions": [
+                  {
+                    "type": "open-uri",
+                    "uri": "https://www.last.fm/user/YOUR_LASTFM_USERNAME"
+                  },
+                  {
+                    "type": "close-menu"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "button",
+              "name": "Homelab",
+              "icon": "home",
+              "iconTheme": "material-symbols-rounded",
+              "selectWorkflow": {
+                "quickSelectKey": "S",
+                "actions": [
+                  {
+                    "type": "open-uri",
+                    "uri": "http://YOUR_HOMELAB_ADDRESS"
+                  },
+                  {
+                    "type": "close-menu"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "type": "submenu",
+          "name": "Dev",
+          "icon": "code",
+          "iconTheme": "material-symbols-rounded",
+          "openWorkflow": {
+            "quickSelectKey": "D",
+            "actions": []
+          },
+          "activateWorkflow": {
+            "quickSelectKey": "Backspace",
+            "actions": [
+              {
+                "type": "close-submenu"
+              }
+            ]
+          },
+          "children": [
+            {
+              "type": "button",
+              "name": "VS Code",
+              "icon": "code",
+              "iconTheme": "material-symbols-rounded",
+              "selectWorkflow": {
+                "quickSelectKey": "V",
+                "actions": [
+                  {
+                    "type": "execute-command",
+                    "command": "code",
+                    "detached": true,
+                    "isolated": false
+                  },
+                  {
+                    "type": "close-menu"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "button",
+              "name": "Project 1",
+              "icon": "folder_code",
+              "iconTheme": "material-symbols-rounded",
+              "selectWorkflow": {
+                "quickSelectKey": "1",
+                "actions": [
+                  {
+                    "type": "execute-command",
+                    "command": "code \"$HOME/YOUR_PROJECTS_DIR/PROJECT_1\"",
+                    "detached": true,
+                    "isolated": false
+                  },
+                  {
+                    "type": "close-menu"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "button",
+              "name": "Project 2",
+              "icon": "folder_code",
+              "iconTheme": "material-symbols-rounded",
+              "selectWorkflow": {
+                "quickSelectKey": "2",
+                "actions": [
+                  {
+                    "type": "execute-command",
+                    "command": "code \"$HOME/YOUR_PROJECTS_DIR/PROJECT_2\"",
+                    "detached": true,
+                    "isolated": false
+                  },
+                  {
+                    "type": "close-menu"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "button",
+              "name": "Project 3",
+              "icon": "folder_code",
+              "iconTheme": "material-symbols-rounded",
+              "selectWorkflow": {
+                "quickSelectKey": "3",
+                "actions": [
+                  {
+                    "type": "execute-command",
+                    "command": "code \"$HOME/YOUR_PROJECTS_DIR/PROJECT_3\"",
+                    "detached": true,
+                    "isolated": false
+                  },
+                  {
+                    "type": "close-menu"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "button",
+              "name": "Workspaces",
+              "icon": "folder_code",
+              "iconTheme": "material-symbols-rounded",
+              "selectWorkflow": {
+                "quickSelectKey": "W",
+                "actions": [
+                  {
+                    "type": "execute-command",
+                    "command": "xdg-open \"$HOME/YOUR_PROJECTS_DIR\"",
+                    "detached": true,
+                    "isolated": false
+                  },
+                  {
+                    "type": "close-menu"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "button",
+              "name": "DBeaver",
+              "icon": "database",
+              "iconTheme": "material-symbols-rounded",
+              "selectWorkflow": {
+                "quickSelectKey": "B",
+                "actions": [
+                  {
+                    "type": "execute-command",
+                    "command": "flatpak run io.dbeaver.DBeaverCommunity",
+                    "detached": true,
+                    "isolated": false
+                  },
+                  {
+                    "type": "close-menu"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "type": "submenu",
+          "name": "Windows",
+          "icon": "select_window",
+          "iconTheme": "material-symbols-rounded",
+          "openWorkflow": {
+            "quickSelectKey": "X",
+            "actions": []
+          },
+          "activateWorkflow": {
+            "quickSelectKey": "Backspace",
+            "actions": [
+              {
+                "type": "close-submenu"
+              }
+            ]
+          },
+          "children": [
+            {
+              "type": "button",
+              "name": "Maximize",
+              "icon": "open_in_full",
+              "iconTheme": "material-symbols-rounded",
+              "selectWorkflow": {
+                "quickSelectKey": "F",
+                "actions": [
+                  {
+                    "type": "close-menu"
+                  },
+                  {
+                    "type": "simulate-hotkey",
+                    "hotkey": "MetaLeft+PageUp"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "button",
+              "name": "Tile Right",
+              "icon": "text_select_jump_to_end",
+              "iconTheme": "material-symbols-rounded",
+              "selectWorkflow": {
+                "quickSelectKey": "R",
+                "actions": [
+                  {
+                    "type": "close-menu"
+                  },
+                  {
+                    "type": "simulate-hotkey",
+                    "hotkey": "MetaLeft+ArrowRight"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "button",
+              "name": "Minimize",
+              "icon": "minimize",
+              "iconTheme": "material-symbols-rounded",
+              "selectWorkflow": {
+                "quickSelectKey": "M",
+                "actions": [
+                  {
+                    "type": "close-menu"
+                  },
+                  {
+                    "type": "simulate-hotkey",
+                    "hotkey": "MetaLeft+KeyM"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "button",
+              "name": "Close",
+              "icon": "cancel_presentation",
+              "iconTheme": "material-symbols-rounded",
+              "selectWorkflow": {
+                "quickSelectKey": "X",
+                "actions": [
+                  {
+                    "type": "close-menu"
+                  },
+                  {
+                    "type": "simulate-hotkey",
+                    "hotkey": "AltLeft+F4"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "button",
+              "name": "Tile Left",
+              "icon": "text_select_jump_to_beginning",
+              "iconTheme": "material-symbols-rounded",
+              "selectWorkflow": {
+                "quickSelectKey": "L",
+                "actions": [
+                  {
+                    "type": "close-menu"
+                  },
+                  {
+                    "type": "simulate-hotkey",
+                    "hotkey": "MetaLeft+ArrowLeft"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "button",
+              "name": "Overview",
+              "icon": "grid_view",
+              "iconTheme": "material-symbols-rounded",
+              "selectWorkflow": {
+                "quickSelectKey": "O",
+                "actions": [
+                  {
+                    "type": "close-menu"
+                  },
+                  {
+                    "type": "simulate-hotkey",
+                    "hotkey": "MetaLeft+KeyW"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "button",
+              "name": "Next Desktop",
+              "icon": "arrow_forward",
+              "iconTheme": "material-symbols-rounded",
+              "selectWorkflow": {
+                "quickSelectKey": "N",
+                "actions": [
+                  {
+                    "type": "close-menu"
+                  },
+                  {
+                    "type": "simulate-hotkey",
+                    "hotkey": "ControlLeft+MetaLeft+ArrowRight"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "button",
+              "name": "Prev Desktop",
+              "icon": "arrow_back",
+              "iconTheme": "material-symbols-rounded",
+              "selectWorkflow": {
+                "quickSelectKey": "P",
+                "actions": [
+                  {
+                    "type": "close-menu"
+                  },
+                  {
+                    "type": "simulate-hotkey",
+                    "hotkey": "ControlLeft+MetaLeft+ArrowLeft"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "type": "submenu",
+          "name": "Media",
+          "icon": "play_circle",
+          "iconTheme": "material-symbols-rounded",
+          "openWorkflow": {
+            "quickSelectKey": "M",
+            "actions": []
+          },
+          "activateWorkflow": {
+            "quickSelectKey": "Backspace",
+            "actions": [
+              {
+                "type": "close-submenu"
+              }
+            ]
+          },
+          "children": [
+            {
+              "type": "button",
+              "name": "Next",
+              "icon": "skip_next",
+              "iconTheme": "material-symbols-rounded",
+              "selectWorkflow": {
+                "quickSelectKey": "N",
+                "actions": [
+                  {
+                    "type": "close-menu"
+                  },
+                  {
+                    "type": "simulate-hotkey",
+                    "hotkey": "MediaTrackNext"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "button",
+              "name": "Play / Pause",
+              "icon": "play_pause",
+              "iconTheme": "material-symbols-rounded",
+              "selectWorkflow": {
+                "quickSelectKey": "P",
+                "actions": [
+                  {
+                    "type": "close-menu"
+                  },
+                  {
+                    "type": "simulate-hotkey",
+                    "hotkey": "MediaPlayPause"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "button",
+              "name": "Previous",
+              "icon": "skip_previous",
+              "iconTheme": "material-symbols-rounded",
+              "selectWorkflow": {
+                "quickSelectKey": "B",
+                "actions": [
+                  {
+                    "type": "close-menu"
+                  },
+                  {
+                    "type": "simulate-hotkey",
+                    "hotkey": "MediaTrackPrevious"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "button",
+              "name": "Mute",
+              "icon": "volume_off",
+              "iconTheme": "material-symbols-rounded",
+              "selectWorkflow": {
+                "quickSelectKey": "M",
+                "actions": [
+                  {
+                    "type": "close-menu"
+                  },
+                  {
+                    "type": "simulate-hotkey",
+                    "hotkey": "AudioVolumeMute"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "type": "submenu",
+          "name": "Clipboard",
+          "icon": "assignment",
+          "iconTheme": "material-symbols-rounded",
+          "openWorkflow": {
+            "quickSelectKey": "C",
+            "actions": []
+          },
+          "activateWorkflow": {
+            "quickSelectKey": "Backspace",
+            "actions": [
+              {
+                "type": "close-submenu"
+              }
+            ]
+          },
+          "children": [
+            {
+              "type": "button",
+              "name": "Paste",
+              "icon": "content_paste_go",
+              "iconTheme": "material-symbols-rounded",
+              "selectWorkflow": {
+                "quickSelectKey": "V",
+                "actions": [
+                  {
+                    "type": "close-menu"
+                  },
+                  {
+                    "type": "simulate-hotkey",
+                    "hotkey": "ControlLeft+KeyV"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "button",
+              "name": "Copy",
+              "icon": "content_copy",
+              "iconTheme": "material-symbols-rounded",
+              "selectWorkflow": {
+                "quickSelectKey": "C",
+                "actions": [
+                  {
+                    "type": "close-menu"
+                  },
+                  {
+                    "type": "simulate-hotkey",
+                    "hotkey": "ControlLeft+KeyC"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "button",
+              "name": "Cut",
+              "icon": "cut",
+              "iconTheme": "material-symbols-rounded",
+              "selectWorkflow": {
+                "quickSelectKey": "X",
+                "actions": [
+                  {
+                    "type": "close-menu"
+                  },
+                  {
+                    "type": "simulate-hotkey",
+                    "hotkey": "ControlLeft+KeyX"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "button",
+              "name": "History",
+              "icon": "history",
+              "iconTheme": "material-symbols-rounded",
+              "selectWorkflow": {
+                "quickSelectKey": "H",
+                "actions": [
+                  {
+                    "type": "close-menu"
+                  },
+                  {
+                    "type": "simulate-hotkey",
+                    "hotkey": "MetaLeft+KeyV"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "type": "submenu",
+          "name": "Folders",
+          "icon": "folder_special",
+          "iconTheme": "material-symbols-rounded",
+          "openWorkflow": {
+            "quickSelectKey": "F",
+            "actions": []
+          },
+          "activateWorkflow": {
+            "quickSelectKey": "Backspace",
+            "actions": [
+              {
+                "type": "close-submenu"
+              }
+            ]
+          },
+          "children": [
+            {
+              "type": "button",
+              "name": "Downloads",
+              "icon": "download",
+              "iconTheme": "material-symbols-rounded",
+              "selectWorkflow": {
+                "quickSelectKey": "D",
+                "actions": [
+                  {
+                    "type": "execute-command",
+                    "command": "xdg-open \"$(xdg-user-dir DOWNLOAD)\"",
+                    "detached": true,
+                    "isolated": false
+                  },
+                  {
+                    "type": "close-menu"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "button",
+              "name": "Documents",
+              "icon": "text_ad",
+              "iconTheme": "material-symbols-rounded",
+              "selectWorkflow": {
+                "quickSelectKey": "O",
+                "actions": [
+                  {
+                    "type": "execute-command",
+                    "command": "xdg-open \"$(xdg-user-dir DOCUMENTS)\"",
+                    "detached": true,
+                    "isolated": false
+                  },
+                  {
+                    "type": "close-menu"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "button",
+              "name": "Pictures",
+              "icon": "imagesmode",
+              "iconTheme": "material-symbols-rounded",
+              "selectWorkflow": {
+                "quickSelectKey": "P",
+                "actions": [
+                  {
+                    "type": "execute-command",
+                    "command": "xdg-open \"$(xdg-user-dir PICTURES)\"",
+                    "detached": true,
+                    "isolated": false
+                  },
+                  {
+                    "type": "close-menu"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "button",
+              "name": "Videos",
+              "icon": "video_camera_front",
+              "iconTheme": "material-symbols-rounded",
+              "selectWorkflow": {
+                "quickSelectKey": "V",
+                "actions": [
+                  {
+                    "type": "execute-command",
+                    "command": "xdg-open \"$(xdg-user-dir VIDEOS)\"",
+                    "detached": true,
+                    "isolated": false
+                  },
+                  {
+                    "type": "close-menu"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "button",
+              "name": "Home",
+              "icon": "home",
+              "iconTheme": "material-symbols-rounded",
+              "selectWorkflow": {
+                "quickSelectKey": "H",
+                "actions": [
+                  {
+                    "type": "execute-command",
+                    "command": "xdg-open ~",
+                    "detached": true,
+                    "isolated": false
+                  },
+                  {
+                    "type": "close-menu"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "button",
+              "name": "Workspaces",
+              "icon": "folder_code",
+              "iconTheme": "material-symbols-rounded",
+              "selectWorkflow": {
+                "quickSelectKey": "W",
+                "actions": [
+                  {
+                    "type": "execute-command",
+                    "command": "xdg-open \"$HOME/YOUR_PROJECTS_DIR\"",
+                    "detached": true,
+                    "isolated": false
+                  },
+                  {
+                    "type": "close-menu"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "type": "submenu",
+          "name": "System",
+          "icon": "settings",
+          "iconTheme": "material-symbols-rounded",
+          "openWorkflow": {
+            "quickSelectKey": "S",
+            "actions": []
+          },
+          "activateWorkflow": {
+            "quickSelectKey": "Backspace",
+            "actions": [
+              {
+                "type": "close-submenu"
+              }
+            ]
+          },
+          "children": [
+            {
+              "type": "button",
+              "name": "Screenshot",
+              "icon": "screenshot_region",
+              "iconTheme": "material-symbols-rounded",
+              "selectWorkflow": {
+                "quickSelectKey": "R",
+                "actions": [
+                  {
+                    "type": "execute-command",
+                    "command": "spectacle -r",
+                    "detached": true,
+                    "isolated": false
+                  },
+                  {
+                    "type": "close-menu"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "button",
+              "name": "Monitor",
+              "icon": "monitoring",
+              "iconTheme": "material-symbols-rounded",
+              "selectWorkflow": {
+                "quickSelectKey": "M",
+                "actions": [
+                  {
+                    "type": "execute-command",
+                    "command": "plasma-systemmonitor",
+                    "detached": true,
+                    "isolated": false
+                  },
+                  {
+                    "type": "close-menu"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "button",
+              "name": "Settings",
+              "icon": "settings",
+              "iconTheme": "material-symbols-rounded",
+              "selectWorkflow": {
+                "quickSelectKey": "S",
+                "actions": [
+                  {
+                    "type": "execute-command",
+                    "command": "systemsettings",
+                    "detached": true,
+                    "isolated": false
+                  },
+                  {
+                    "type": "close-menu"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "button",
+              "name": "Calculator",
+              "icon": "calculate",
+              "iconTheme": "material-symbols-rounded",
+              "selectWorkflow": {
+                "quickSelectKey": "C",
+                "actions": [
+                  {
+                    "type": "execute-command",
+                    "command": "kcalc",
+                    "detached": true,
+                    "isolated": false
+                  },
+                  {
+                    "type": "close-menu"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "button",
+              "name": "Lock",
+              "icon": "lock",
+              "iconTheme": "material-symbols-rounded",
+              "selectWorkflow": {
+                "quickSelectKey": "L",
+                "actions": [
+                  {
+                    "type": "execute-command",
+                    "command": "loginctl lock-session",
+                    "detached": true,
+                    "isolated": false
+                  },
+                  {
+                    "type": "close-menu"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "button",
+              "name": "Power",
+              "icon": "power_settings_new",
+              "iconTheme": "material-symbols-rounded",
+              "selectWorkflow": {
+                "quickSelectKey": "P",
+                "actions": [
+                  {
+                    "type": "execute-command",
+                    "command": "qdbus-qt6 org.kde.LogoutPrompt /LogoutPrompt org.kde.LogoutPrompt.promptAll",
+                    "detached": true,
+                    "isolated": false
+                  },
+                  {
+                    "type": "close-menu"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "shortcut": "Control+Space",
+    "shortcutID": "daily-menu",
+    "useFixedPosition": false,
+    "fixedMenuPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "anchored": false,
+    "hoverMode": false,
+    "tags": []
+  }
+}
