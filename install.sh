@@ -8,8 +8,8 @@ set -euo pipefail
 REPO=$(cd "$(dirname "$0")" && pwd)
 WORK=$(mktemp -d)
 BACKUP=$HOME/rice-backup-$(date +%F-%H%M%S)
-VIDEO=$HOME/Videos/rice-wallpaper/synthwave-girl-mono.mp4
-LOCKVIDEO=$HOME/Videos/rice-wallpaper/digital-gaze-mono.mp4
+VIDEO=$HOME/Videos/rice-wallpaper/synthwave-girl-mono.webm
+LOCKVIDEO=$HOME/Videos/rice-wallpaper/digital-gaze-mono.webm
 STILL=$HOME/Pictures/rice-lockscreen.png
 step() { printf '\n==> %s\n' "$*"; }
 plasma() { qdbus-qt6 org.kde.plasmashell /PlasmaShell org.kde.PlasmaShell.evaluateScript "$1"; }
