@@ -1,0 +1,10 @@
+/* Monochrome new tab and blank page. */
+@-moz-document url("about:newtab"), url("about:home"), url("about:blank"), url("about:privatebrowsing") {
+  :root {
+    --newtab-background-color: #161616 !important;
+    --newtab-background-color-secondary: #232323 !important;
+    --newtab-text-primary-color: #fcfcfc !important;
+    --newtab-primary-action-background: #c8c8c8 !important;
+  }
+  body { background: #161616 url("bg.png") center / cover fixed no-repeat !important; font-family: "JetBrains Mono", monospace !important; }
+}

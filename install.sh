@@ -98,6 +98,26 @@ kwriteconfig6 --file konsolerc --group "Desktop Entry" --key DefaultProfile Mono
 mkdir -p "$HOME/.config/kando/menu-themes"
 cp -r "$REPO/assets/kando-theme/rice-mono" "$HOME/.config/kando/menu-themes/"
 
+step "Zen browser"
+# the profile Zen actually opens is the Default= of the [Install...] section
+zen=
+for z in "$HOME/.config/zen" "$HOME/.zen"; do
+  [[ -f $z/profiles.ini ]] || continue
+  prof=$(sed -n '/^\[Install/,/^$/s/^Default=//p' "$z/profiles.ini" | head -1)
+  if [[ -n $prof && -d $z/$prof ]]; then zen="$z/$prof"; break; fi
+done
+if [[ -n $zen ]]; then
+  mkdir -p "$zen/chrome" "$BACKUP/zen"
+  for f in user.js chrome/userChrome.css chrome/userContent.css; do
+    if [[ -f $zen/$f ]]; then cp "$zen/$f" "$BACKUP/zen/"; fi
+  done
+  cp "$REPO/assets/zen/userChrome.css" "$REPO/assets/zen/userContent.css" "$zen/chrome/"
+  cp "$REPO/assets/zen/user.js" "$zen/"
+  cp "$REPO/assets/wallpapers/konsole-bg.png" "$zen/chrome/bg.png"
+else
+  echo "Zen profile not found: start Zen once, then re-run."
+fi
+
 step "Panel and desktop widgets"
 # keep only pinned apps that exist on this machine
 launchers=$(while read -r l; do

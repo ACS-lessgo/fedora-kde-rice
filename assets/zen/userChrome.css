@@ -1,0 +1,20 @@
+/* Monochrome rice: greys from Monochrome.colors, JetBrains Mono. */
+:root, :root:not([_]) {
+  --zen-primary-color: #c8c8c8 !important;
+  --zen-main-browser-background: #161616 !important;
+  --zen-main-browser-background-toolbar: #161616 !important;
+  --zen-browser-content-background: #161616 !important;
+  --toolbar-bgcolor: #232323 !important;
+  --toolbar-color: #fcfcfc !important;
+  --toolbar-field-background-color: #2c2c2c !important;
+  --toolbar-field-focus-background-color: #2c2c2c !important;
+  --arrowpanel-background: #232323 !important;
+  --arrowpanel-color: #fcfcfc !important;
+  --arrowpanel-border-color: #4d4d4d !important;
+  --color-accent-primary: #c8c8c8 !important;
+  --focus-outline-color: #9a9a9a !important;
+  font-family: "JetBrains Mono", monospace !important;
+}
+menupopup, panel, tooltip, #urlbar, .tabbrowser-tab { font-family: "JetBrains Mono", monospace !important; }
+/* grey favicons, like the grey app icons */
+.tab-icon-image { filter: grayscale(1); }

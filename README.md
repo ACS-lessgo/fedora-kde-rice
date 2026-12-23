@@ -12,7 +12,7 @@ git clone https://github.com/ACS-lessgo/fedora-kde-rice.git && cd fedora-kde-ric
 Log out and back in afterwards.
 
 ## What it sets up
-Monochrome colors, JetBrains Mono, grey app icons, monochrome Konsole, auto-hiding island panel, video wallpaper on
+Monochrome colors, JetBrains Mono, grey app icons, monochrome Konsole, monochrome Zen browser (if installed and opened once), auto-hiding island panel, video wallpaper on
 desktop and lock screen, still image on the login screen, audio visualizer, YoRHa HUD, binary
 clock, Meta+M to minimize, Kando's KWin integration.
 
