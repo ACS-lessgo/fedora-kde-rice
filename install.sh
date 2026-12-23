@@ -21,7 +21,7 @@ for f in kdeglobals kwinrc plasmarc plasmashellrc plasma-org.kde.plasma.desktop-
 done
 
 step "Packages (sudo)"
-sudo dnf install -y git gcc-c++ make cmake ninja-build extra-cmake-modules gettext \
+sudo dnf install -y git curl gcc-c++ make cmake ninja-build extra-cmake-modules gettext \
   libplasma-devel plasma-workspace-devel layer-shell-qt-devel kwin-devel \
   qt6-qtbase-devel qt6-qtdeclarative-devel qt6-qtwebsockets-devel qt6-qttools \
   kf6-ki18n-devel kf6-kpackage-devel libdrm-devel libepoxy-devel wayland-devel libxkbcommon-devel \
@@ -62,6 +62,14 @@ step "Wallpaper"
 mkdir -p "${VIDEO%/*}" "${STILL%/*}"
 cp "$REPO/assets/wallpapers/${VIDEO##*/}" "$VIDEO"
 cp "$REPO/assets/wallpapers/${STILL##*/}" "$STILL"
+
+step "Nerd Font (terminal icons)"
+NERD=$HOME/.local/share/fonts/JetBrainsMonoNerd
+if [[ ! -d $NERD ]]; then
+  curl -sfL -o "$WORK/nerd.tar.xz" https://github.com/ryanoasis/nerd-fonts/releases/latest/download/JetBrainsMono.tar.xz
+  mkdir -p "$NERD" && tar -xJf "$WORK/nerd.tar.xz" -C "$NERD" --wildcards '*.ttf' '*OFL*'
+  fc-cache -f "$NERD" >/dev/null
+fi
 
 step "Colors, fonts, icons"
 mkdir -p "$HOME/.local/share/color-schemes" "$HOME/.config/panel-colorizer/presets"
