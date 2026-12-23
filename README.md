@@ -20,7 +20,8 @@ It **replaces your panels**. Old settings are copied to `~/rice-backup-<date>/`.
 
 ## Not automated
 - Installing your apps. Pinned apps that are missing are skipped.
-- Kando itself: install it, fill in the placeholders below, then import `assets/kando-menu.json`.
+- Kando itself: install it, fill in the placeholders below, then import `assets/kando-menu.json`. Pick the
+  **Rice Mono** menu theme in Kando settings (installed by the script).
 - After a Plasma/KWin upgrade, re-run `install.sh` to rebuild the compiled plugins.
 - New apps show colored icons until you run `python3 grey-icons.py` again.
 

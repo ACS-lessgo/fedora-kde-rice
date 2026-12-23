@@ -95,6 +95,9 @@ kwriteconfig6 --file "$scheme" --group General --key FillStyle Crop
 if [[ -f $HOME/.config/konsolerc ]]; then cp "$HOME/.config/konsolerc" "$BACKUP/"; fi
 kwriteconfig6 --file konsolerc --group "Desktop Entry" --key DefaultProfile Monochrome.profile
 
+mkdir -p "$HOME/.config/kando/menu-themes"
+cp -r "$REPO/assets/kando-theme/rice-mono" "$HOME/.config/kando/menu-themes/"
+
 step "Panel and desktop widgets"
 # keep only pinned apps that exist on this machine
 launchers=$(while read -r l; do
