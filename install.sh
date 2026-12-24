@@ -156,9 +156,11 @@ conf(v,["General"],{visualizerStyle:2,orientation:2,roundedBars:true,barWidth:4,
 var h=d.addWidget("com.axzoros.yorhahud");
 var c=d.addWidget("org.kde.plasma.binaryclock"); conf(c,["Appearance"],{showSeconds:true,showOffLeds:true});
 
-d.wallpaperPlugin="luisbocanegra.smart.video.wallpaper.reborn";
 var f="file://'"$VIDEO"'";
-conf(d,["Wallpaper",d.wallpaperPlugin,"General"],{VideoUrls:JSON.stringify([{filename:f,enabled:true,duration:0,customDuration:0,playbackRate:0,loop:false}]),LastVideo:f});
+desktops().filter(function(x){return x.screen>=0}).forEach(function(x){
+ x.wallpaperPlugin="luisbocanegra.smart.video.wallpaper.reborn";
+ conf(x,["Wallpaper",x.wallpaperPlugin,"General"],{VideoUrls:JSON.stringify([{filename:f,enabled:true,duration:0,customDuration:0,playbackRate:0,loop:false}]),LastVideo:f});
+});
 
 var snap=function(n){return Math.round(n/16)*16};
 print([d.id, g.width, g.height, c.id,
