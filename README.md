@@ -48,3 +48,21 @@ delete the items for apps you do not use.
 Panel presets from the original rice. Panel Colorizer and Kurve by luisbocanegra, YoRHa HUD by
 AxZoRos, KWin integration by the Kando project, wallpaper from desktophut.com. Wallpaper and HUD copies are
 in `assets/`; they belong to their authors.
+
+## Claude Code setup
+My [Claude Code](https://claude.com/claude-code) settings, plugins and rules. Works on Linux and macOS,
+and is separate from the desktop rice above.
+
+```bash
+git clone https://github.com/ACS-lessgo/fedora-kde-rice.git && cd fedora-kde-rice
+bash claude/install.sh
+claude   # then /login
+```
+
+1. Installs Claude Code if it is missing.
+2. Replaces `~/.claude/settings.json` (the old one is saved as `settings.json.bak`).
+3. Adds the plugin marketplaces and installs the plugins. Any `FAILED:` line names one that did not.
+4. Copies the Python, TypeScript and Vue rules from [ECC](https://github.com/affaan-m/ECC).
+
+Some plugin hooks need Node.js. Plugins install at their latest versions and belong to their authors.
+Login, chat history and memory are not included.
