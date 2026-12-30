@@ -66,3 +66,21 @@ claude   # then /login
 
 Some plugin hooks need Node.js. Plugins install at their latest versions and belong to their authors.
 Login, chat history and memory are not included.
+
+## VS Code setup
+A `Dev` profile for Rust, Python, Go and JS/Vue: Monochrome Dark, grey Material icons. Works on Linux
+and macOS, and is separate from the desktop rice above.
+
+```bash
+git clone https://github.com/ACS-lessgo/fedora-kde-rice.git && cd fedora-kde-rice
+bash vscode/install.sh
+```
+
+It creates the profile if needed, installs `vscode/extensions.txt` and replaces the profile's
+`settings.json` (the old one is saved as `settings.json.bak`). Other profiles are not touched.
+
+Install these yourself:
+- [JetBrains Mono Nerd Font](https://www.nerdfonts.com/font-downloads)
+- Rust: `rustup component add rust-analyzer rust-src clippy rustfmt`
+- Go: `gopls`, `delve`, `golangci-lint` (v2)
+- `shellcheck`
