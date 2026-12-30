@@ -84,3 +84,15 @@ Install these yourself:
 - Rust: `rustup component add rust-analyzer rust-src clippy rustfmt`
 - Go: `gopls`, `delve`, `golangci-lint` (v2)
 - `shellcheck`
+
+## Dev tools
+Installs Rust, Python, Go and JS tooling, Docker, VS Code with the `Dev` profile above, Warp and CLI
+utilities. Safe to re-run; `FAILED:` lines name what did not install.
+
+```bash
+bash dev/install.sh                                        # macOS or Fedora
+powershell -ExecutionPolicy Bypass -File dev\install.ps1   # Windows
+```
+
+It also adds `zoxide`, `ls` and `cat` shortcuts to your shell startup file and sets `delta` as the git
+pager. It does not set your git name or email, or log you in to `gh`.
